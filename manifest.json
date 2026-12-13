@@ -1,0 +1,214 @@
+{
+  "README.md": {
+    "bytes": 287,
+    "sha256": "d4da38f17d99706daf8295ffa7ffe20d9dd2e0a214cf8d97b82bb735472d0b5b"
+  },
+  "index.html": {
+    "bytes": 3345,
+    "sha256": "75de80f4211c227bfca273c4b80559a810a900e8246e102dd63b935cc9194e94"
+  },
+  "fundamentos/03-Metodologia-Investigacao-Historica.md": {
+    "bytes": 12138,
+    "sha256": "18b554ac82b6e99dbac67356be4c6d6bf0cc65cccea9f85554c1a47ca8a614fc"
+  },
+  "fundamentos/03-Metodologia-Investigacao-Historica.html": {
+    "bytes": 14250,
+    "sha256": "c6e041852c01d3f541b1dfd97bba76df76c128eb7ae54bcccbb61e23872c5882"
+  },
+  "fundamentos/02-Fundamentos-Historicos-Medicina-Vascular.md": {
+    "bytes": 9234,
+    "sha256": "3464cac853cfbd67c5b87d7957252ff2612f7e186b3aaa32db61b07ba6f81da7"
+  },
+  "fundamentos/01-Introducao-Geral.md": {
+    "bytes": 6834,
+    "sha256": "fd37b6a104bf55dbdc656272cbfb1ce1c5400b33bd440fe06b94546bd208326b"
+  },
+  "fundamentos/02-Fundamentos-Historicos-Medicina-Vascular.html": {
+    "bytes": 11918,
+    "sha256": "ed9c003f39ce3cd2e6a96fa9a6ca2d3f48c13d0528fe8c24b8975eb929a0426c"
+  },
+  "fundamentos/01-Introducao-Geral.html": {
+    "bytes": 8568,
+    "sha256": "768b194867e5cc73c702a9bac10f65861baefd0be30be33ee01a6f85527c74fc"
+  },
+  "preliminares/04-Sumario.md": {
+    "bytes": 2608,
+    "sha256": "481e85cb4bc8d41732d7a40fc558093b36fb6f9343d613fface5ca0815264ef2"
+  },
+  "preliminares/03-Apresentacao.html": {
+    "bytes": 4284,
+    "sha256": "4d3b7070e5a665e2a4b5dcce3f042beb23d8b9b8658841e9c7c6a671361c2705"
+  },
+  "preliminares/01-Epigrafe.html": {
+    "bytes": 934,
+    "sha256": "eb3bc09841a42469b3e2b52f6f44a2b15516ba6776b33c83b431ca7eb30587e8"
+  },
+  "preliminares/03-Apresentacao.md": {
+    "bytes": 3328,
+    "sha256": "4603676e3dac8032ef2acedb7d3d736ea51e7a156e579c895fb8f120c867e4fd"
+  },
+  "preliminares/01-Epigrafe.md": {
+    "bytes": 219,
+    "sha256": "b30e156900d6a9a7989cff7a5c3f771ad6119ee7ecb8ec9e503b098bba233f9f"
+  },
+  "preliminares/02-Prefacio.md": {
+    "bytes": 2407,
+    "sha256": "6486865a0d39ee26d3642eb615e9f12ecf56cc0f4050515d137cffd1d11e8b5a"
+  },
+  "preliminares/04-Sumario.html": {
+    "bytes": 4029,
+    "sha256": "98b43faee28b4ed87c884e0c6ebfa84a2e951ff29e7a6281086463cbaaa7e708"
+  },
+  "preliminares/02-Prefacio.html": {
+    "bytes": 3189,
+    "sha256": "01bace43998a2e7fe2619eb8ea2013a3fe482a0701bad37de452d117e026dba5"
+  },
+  "capitulos/05-linfedema/auditoria.md": {
+    "bytes": 131,
+    "sha256": "df46d8ab69990cb435566a63ffd9908be47b4ff0027ad72e9ebef9ecd48ca78e"
+  },
+  "capitulos/05-linfedema/manuscrito.md": {
+    "bytes": 41219,
+    "sha256": "8d5b7eed9048ceb880b452f1d53542f9968bd129aaed32053fbdfe9c9cbade55"
+  },
+  "capitulos/05-linfedema/changelog.md": {
+    "bytes": 88,
+    "sha256": "6ab1486d4d48636a86f4535bcec529d87d5051a803ca4dfede7bc1cb3ab6071b"
+  },
+  "capitulos/05-linfedema/index.html": {
+    "bytes": 52579,
+    "sha256": "c052c126c44c850580bcd1d544c1f6cfd579ae149657737f046fd8d477136eca"
+  },
+  "capitulos/04-aneurismas-arteriais/auditoria.md": {
+    "bytes": 131,
+    "sha256": "df46d8ab69990cb435566a63ffd9908be47b4ff0027ad72e9ebef9ecd48ca78e"
+  },
+  "capitulos/04-aneurismas-arteriais/manuscrito.md": {
+    "bytes": 27343,
+    "sha256": "8dee6ce4dd2012bdc71a2bd54de2ef4816ba2c67b5a9373a9e44bf0f34a614ea"
+  },
+  "capitulos/04-aneurismas-arteriais/changelog.md": {
+    "bytes": 88,
+    "sha256": "6ab1486d4d48636a86f4535bcec529d87d5051a803ca4dfede7bc1cb3ab6071b"
+  },
+  "capitulos/04-aneurismas-arteriais/index.html": {
+    "bytes": 39745,
+    "sha256": "e0f7a764f27e91326134081dd1aee26412b415236c89f9b8164fb88460e508f4"
+  },
+  "capitulos/03-tromboembolismo-venoso/auditoria.md": {
+    "bytes": 131,
+    "sha256": "df46d8ab69990cb435566a63ffd9908be47b4ff0027ad72e9ebef9ecd48ca78e"
+  },
+  "capitulos/03-tromboembolismo-venoso/manuscrito.md": {
+    "bytes": 26094,
+    "sha256": "d9d650e7b6ab4e34d9c0a4458aa680e50e83b3aaede274f41042cfca20b987fa"
+  },
+  "capitulos/03-tromboembolismo-venoso/changelog.md": {
+    "bytes": 88,
+    "sha256": "6ab1486d4d48636a86f4535bcec529d87d5051a803ca4dfede7bc1cb3ab6071b"
+  },
+  "capitulos/03-tromboembolismo-venoso/index.html": {
+    "bytes": 29994,
+    "sha256": "5701d22b9d5ac4304c18a75a80cf6c04a9f1e7b0f617eff04adc95b61d0f0fb3"
+  },
+  "capitulos/02-pe-diabetico/auditoria.md": {
+    "bytes": 131,
+    "sha256": "df46d8ab69990cb435566a63ffd9908be47b4ff0027ad72e9ebef9ecd48ca78e"
+  },
+  "capitulos/02-pe-diabetico/manuscrito.md": {
+    "bytes": 31800,
+    "sha256": "7cfcb8fe5a984555911446522841c3e5b610de8bd682ba9f012017610082bb24"
+  },
+  "capitulos/02-pe-diabetico/changelog.md": {
+    "bytes": 88,
+    "sha256": "6ab1486d4d48636a86f4535bcec529d87d5051a803ca4dfede7bc1cb3ab6071b"
+  },
+  "capitulos/02-pe-diabetico/index.html": {
+    "bytes": 46179,
+    "sha256": "189de542ea1bbc1f6c1c7cf928a7b9c81aeac7e6aaf538bb05d7da447f3aaee0"
+  },
+  "capitulos/06-trauma-vascular/auditoria.md": {
+    "bytes": 131,
+    "sha256": "df46d8ab69990cb435566a63ffd9908be47b4ff0027ad72e9ebef9ecd48ca78e"
+  },
+  "capitulos/06-trauma-vascular/manuscrito.md": {
+    "bytes": 34475,
+    "sha256": "de8691f2234965da53b2a422a3fda6ead079fbb222cb71ca2c6102ba97791c50"
+  },
+  "capitulos/06-trauma-vascular/changelog.md": {
+    "bytes": 88,
+    "sha256": "6ab1486d4d48636a86f4535bcec529d87d5051a803ca4dfede7bc1cb3ab6071b"
+  },
+  "capitulos/06-trauma-vascular/index.html": {
+    "bytes": 44276,
+    "sha256": "1545d49cda2bdf0f0d333411e39373ba890e192869ea94c46fc9f7363f51c8a7"
+  },
+  "capitulos/01-doenca-venosa-cronica/auditoria.md": {
+    "bytes": 131,
+    "sha256": "df46d8ab69990cb435566a63ffd9908be47b4ff0027ad72e9ebef9ecd48ca78e"
+  },
+  "capitulos/01-doenca-venosa-cronica/manuscrito.md": {
+    "bytes": 31449,
+    "sha256": "1b3557da3950b32b554c69a05325085400795403756849b458773ac111187093"
+  },
+  "capitulos/01-doenca-venosa-cronica/changelog.md": {
+    "bytes": 88,
+    "sha256": "6ab1486d4d48636a86f4535bcec529d87d5051a803ca4dfede7bc1cb3ab6071b"
+  },
+  "capitulos/01-doenca-venosa-cronica/index.html": {
+    "bytes": 40901,
+    "sha256": "42d94c548f4f44542ec30dd9b971997347d44d250cfc357221de45b28c0daa18"
+  },
+  "capitulos/01-doenca-venosa-cronica/graficos/eschar.svg": {
+    "bytes": 463,
+    "sha256": "85c1056baa90a5c1ae422917cda85b442b15f40bcc87421bd2948265d4c53022"
+  },
+  "capitulos/01-doenca-venosa-cronica/graficos/evra.svg": {
+    "bytes": 463,
+    "sha256": "f9845a7a3a04946605361beb9aeea7b448da624956144f380062a0400d7a59dc"
+  },
+  "capitulos/01-doenca-venosa-cronica/dados/evra.csv": {
+    "bytes": 176,
+    "sha256": "36c703d14bb6f8627257b887d32d1d0980220a75b432ae289a1803654771227e"
+  },
+  "capitulos/01-doenca-venosa-cronica/dados/eschar.csv": {
+    "bytes": 142,
+    "sha256": "7074f9ab9e5ff4a9c57e7cd9378fce88c37c44763becd1004997081002352136"
+  },
+  "capitulos/01-doenca-venosa-cronica/fontes/manifest.csv": {
+    "bytes": 255,
+    "sha256": "87e02533a85aa33dc1830a5a744d733e37ae2cf7755ea14f0bf7274d31f8be98"
+  },
+  "capitulos/06-trauma-vascular/fontes/manifest.csv": {
+    "bytes": 85,
+    "sha256": "7e18c603807a965dbbe909a87a422ca380b5f53dbd7107464a84abed44014943"
+  },
+  "capitulos/02-pe-diabetico/fontes/manifest.csv": {
+    "bytes": 85,
+    "sha256": "7e18c603807a965dbbe909a87a422ca380b5f53dbd7107464a84abed44014943"
+  },
+  "capitulos/03-tromboembolismo-venoso/fontes/manifest.csv": {
+    "bytes": 85,
+    "sha256": "7e18c603807a965dbbe909a87a422ca380b5f53dbd7107464a84abed44014943"
+  },
+  "capitulos/04-aneurismas-arteriais/fontes/manifest.csv": {
+    "bytes": 85,
+    "sha256": "7e18c603807a965dbbe909a87a422ca380b5f53dbd7107464a84abed44014943"
+  },
+  "capitulos/05-linfedema/fontes/manifest.csv": {
+    "bytes": 85,
+    "sha256": "7e18c603807a965dbbe909a87a422ca380b5f53dbd7107464a84abed44014943"
+  },
+  "assets/js/book.js": {
+    "bytes": 450,
+    "sha256": "1a349a17511a7d07e38c1f7ce8731378f095b0c927634d53d8d2d1d763af0fd3"
+  },
+  "assets/img/marca.svg": {
+    "bytes": 486,
+    "sha256": "f140754c679aa4a8c8226098a4028d045191fc57beacdf90f6366e5fb70f72de"
+  },
+  "assets/css/book.css": {
+    "bytes": 2900,
+    "sha256": "46aca151bd89434283fd1695d8cd8ccaf5f25e52f54c59eae08d48088adab989"
+  }
+}
